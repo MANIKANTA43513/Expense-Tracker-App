@@ -2,8 +2,8 @@
 A full-stack Expense Tracker application that allows users to register, login, and manage their daily expenses efficiently.
 Built using MERN stack with modern tooling and deployed using Render and Vercel.
 🚀 Live Demo
-🌐 Frontend: https://your-vercel-url.vercel.app�
-🔗 Backend API: https://your-render-url.onrender.com�
+🌐 Frontend: https://my-money-manager-psi.vercel.app/
+🔗 Backend API: https://expense-tracker-app-sgba.onrender.com/
 🧱 Tech Stack
 Frontend
 React (Vite)
@@ -71,7 +71,7 @@ VITE_API_URL=https://your-render-url.onrender.com
 1️⃣ Clone Repository
 Copy code
 
-git clone https://github.com/your-username/Expense-Tracker-App.git
+
 cd Expense-Tracker-App
 2️⃣ Backend Setup
 Copy code
